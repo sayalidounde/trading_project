@@ -1,111 +1,268 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Trading Course</title>
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GScalper — Trading Course</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="home">
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Master Trading From Scratch</h1>
-            <p>Learn stock market, trading techniques, risk management, and hands‑on strategies from an expert mentor.</p>
-            <button class="btn">Enroll Now</button>
+ <!-- TRANSPARENT CYLINDRICAL NAVBAR -->
+<header class="site-header">
+  <nav class="navbar">
+
+    <!-- BRAND LOGO FROM IMAGES FOLDER -->
+    <a class="brand" href="index.html" aria-label="GScalper Home">
+      <img src="images/circle-logo.png" class="brand-logo" alt="GScalper Logo">
+      <span class="brand-text">GScalper</span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">
+      <span class="hamb"></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Courses</a></li>
+      <li><a href="#events">Event</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+
+  <!-- HERO (big background images from Unsplash) -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Master Trading From Scratch</h1>
+      <p>Learn psychology, technical strategy and live market execution — trade confidently and independently.</p>
+      <div class="hero-cta">
+        <button class="btn enroll-btn">Enroll Now</button>
+        <a class="btn btn-outline" href="#gallery">View Course</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / OWNER (owner image smaller, info on left) -->
+  <section class="owner-section" id="about">
+    <div class="owner-left">
+      <div class="owner-info-card">
+        <h2>About GScalper</h2>
+        <p>Hi,I'm <strong>Vikas Gupta</strong> - Mr. GScalper.<br>Welcome to GScalper, where your training journey truly transform.<br><br><strong>GScalper</strong> was built to transform traders from emotional decision-makers into disciplined, confident professionals.</p>
+        <p>We combine psychology, strategy, and live market practice to create traders who think clearly and execute with precision.</p>
+        <p>Here, you don’t follow signals — you master one strategy, trust your process, and trade independently.</p>
+      </div>
+    </div>
+
+
+     <div class="owner-right">
+  <div class="owner-photo-wrapper">
+    <img src="images/ownerImage.jpg" alt="Founder & Trading Mentor" class="owner-img" />
+    <h3 class="owner-title">Founder & Trading Mentor</h3>
+    <p class="owner-subtitle">GScalper – Head of Training</p>
+  </div>
+  </div>
+    
+  </section>
+
+
+ 
+
+
+  <!-- FEATURES (bigger cards) -->
+  <section class="features" aria-label="features">
+    <div class="feature-card">
+        
+      <div class="feature-icon">🎥</div>
+      <h3>Zoom Live Classes</h3>
+      <p>Interactive sessions with live market execution.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📅</div>
+      <h3>25 Days (14 Sessions)</h3>
+      <p>Compact, practical and results-driven schedule.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">❓</div>
+      <h3>1 Month Doubt Support</h3>
+      <p>Post-course doubt clearing & mentorship.</p>
+    </div>
+  </section>
+
+  <section class="youtube-section">
+    <h2>HOW TO OPEN BINANCE ACCOUNT</h2>
+
+    <!-- Clickable YouTube Card -->
+    <a href="https://youtube.com/@gscalper?si=bFUu73NsMNSntppO" target="_blank" class="youtube-card">
+        <img src="images/youtube.jpg" alt="Binance YouTube Video">
+    </a>
+</section>
+
+
+  <!-- BATCHES (larger cards, zoom on hover) -->
+  <section class="batches" id="events">
+    <h2>Available Batches</h2>
+    <div class="batch-list">
+      <article class="batch-card">
+        <h3>Morning Batch</h3>
+        <p class="start">Starts: 5th July</p>
+        <p class="desc">Ideal for early birds — live market practice daily.</p>
+        <button class="btn enroll-btn">Enroll Now</button>
+      </article>
+
+      <article class="batch-card">
+        <h3>Evening Batch</h3>
+        <p class="start">Starts: 10th July</p>
+        <p class="desc">Sessions after market close with strategy reviews.</p>
+        <button class="btn enroll-btn">Enroll Now</button>
+      </article>
+
+      <article class="batch-card">
+        <h3>Weekend Batch</h3>
+        <p class="start">Starts: 15th July</p>
+        <p class="desc">Weekend-only intensive program.</p>
+        <button class="btn enroll-btn">Enroll Now</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+  <h2 class="gallery-title">Course Details</h2>
+
+  <div class="gallery-grid">
+
+  <div class="gallery-card">
+    <img src="images/course-5.jpg">
+  </div>
+
+  <div class="gallery-card">
+    <img src="images/course-2.jpg">
+  </div>
+
+  <div class="gallery-card">
+    <video src="images/review_vdo.mp4" controls></video>
+  </div>
+
+  <div class="gallery-card">
+    <img src="images/course-3.jpg">
+  </div>
+
+  <div class="gallery-card">
+    <img src="images/course-4.jpg">
+  </div>
+
+  <div class="gallery-card">
+    <video src="images/video-2.mp4" controls></video>
+    
+  </div>
+
+</div>
+
+</section>
+
+    <!-- CONTACT FORM -->
+
+<section class="contact-main-section" id="contact">
+  <div class="contact-main-card">
+    <div class="contact-main-info">
+      <h2>Contact Information</h2>
+      <p>Reach out directly via email or visit our office. We'll reply within 24–48 hours.</p>
+      <div class="info-box">
+        <span class="icon"><i class="fas fa-envelope"></i></span>
+        <div>
+          <span class="info-label">Email</span><br>
+          <span class="info-value">gscalpers@gmail.com</span>
         </div>
-    </section>
-
-    <!-- Owner  -->
-    <section class="owner-section">
-        <div class="owner-card">
-            <img src="ownerImage.jpg" alt="Owner"/>
-            <h2>Course Mentor</h2>
-            <p>John Doe – 8+ years of market experience, professional trader & educator.</p>
+      </div>
+      
+      <div class="info-box">
+        <span class="icon"><i class="fas fa-phone"></i></span>
+        <div>
+          <span class="info-label">Phone</span><br>
+          <span class="info-value">+91 8421493018</span>
         </div>
-    </section>
-
-    <!-- Feature  -->
-    <section class="features">
-        <div class="feature-card">
-            <div class="icon">🎥</div>
-            <h3>Zoom Live Classes</h3>
+      </div>
+    </div>
+    <div class="contact-main-form">
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          </div>
         </div>
-        <div class="feature-card">
-            <div class="icon">📅</div>
-            <h3>25 Days (14 Sessions)</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone (Optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="How can we help?">
+          </div>
         </div>
-        <div class="feature-card">
-            <div class="icon">❓</div>
-            <h3>1 Month Doubt Support</h3>
+        <div class="form-group" style="width:100%">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us more about your inquiry..." required></textarea>
         </div>
-    </section>
-
-    <!-- Batch  -->
-    <section class="batches">
-        <h2>Available Batches</h2>
-        <div class="batch-list">
-            <div class="batch-card">
-                <h3>Morning Batch</h3>
-                <p>Starts: 5th July</p>
-                <button class="btn">Enroll Now</button>
-            </div>
-
-            <div class="batch-card">
-                <h3>Evening Batch</h3>
-                <p>Starts: 10th July</p>
-                <button class="btn">Enroll Now</button>
-            </div>
-
-            <div class="batch-card">
-                <h3>Weekend Batch</h3>
-                <p>Starts: 15th July</p>
-                <button class="btn">Enroll Now</button>
-            </div>
+        <div class="form-actions">
+          <button type="submit" class="send-btn">Send Message <i class="fas fa-paper-plane"></i></button>
         </div>
-    </section>
+       
+      </form>
+    </div>
+  </div>
+</section>
 
-    <!-- Gallery  -->
-    <section class="gallery">
-        <h2>Gallery</h2>
-        <div class="gallery-list">
-            <div class="gallery-card">
-                <img src="img1.jpg" alt="Gallery Image" />
-            </div>
-            <div class="gallery-card">
-                <img src="img2.jpg" alt="Gallery Image" />
-            </div>
-            <div class="gallery-card video">
-                <video controls>
-                    <source src="video1.mp4" type="video/mp4" />
-                </video>
-            </div>
-        </div>
-    </section>
 
-    <!-- Course Details -->
-    <section class="course-details">
-        <h2>Course Details</h2>
-        <div class="detail-list">
-            <div class="detail-card">
-                <h3>Technical Analysis</h3>
-                <p>Learn chart patterns, indicators, price action, and more.</p>
-            </div>
-            <div class="detail-card">
-                <h3>Risk Management</h3>
-                <p>Understand position sizing, stop-loss, and capital protection.</p>
-            </div>
-            <div class="detail-card">
-                <h3>Live Market Training</h3>
-                <p>Hands-on sessions with real market data.</p>
-            </div>
-            <div class="detail-card">
-                <h3>Trading Psychology</h3>
-                <p>Master discipline, control emotions & build winning mindset.</p>
-            </div>
-        </div>
-    </section>
 
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <p>Powered by Word Lane Tech <br> © GScalper 2025 All rights reserved.</p>
+     
+      </div>
+
+      <div class="footer-right">
+       <div class="footer-icons">
+          <p><strong>Email:</strong> gscalpers@gmail.com</p>
+        <p><strong>Phone:</strong> +91 8421493018</p>
+         <a href="mailto:gscalpers@gmail.com"><i class="fas fa-envelope"></i></a>
+         <a href="https://wa.me/8421493018" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://youtube.com/@gscalper?si=bFUu73NsMNSntppO" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.instagram.com/gscalper_?igsh=N29peGFtc2dhemNt" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/vikas-gupta-576780335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+      
+        
+      </div>
+    </div>
+  </footer>
+
+ <!-- Lightbox Popup -->
+<div id="lightbox" class="lightbox">
+  <span class="close-btn">&times;</span>
+  <div class="lightbox-content">
+    <img id="lightbox-img" style="display:none;">
+    <video id="lightbox-video" controls style="display:none;"></video>
+  </div>
+</div>
+  <!-- Floating WhatsApp (Community channel) -->
+  <a class="floating-whatsapp" href="https://whatsapp.com/channel/0029VbB8jOX9Gv7XrH3aXv29" target="_blank" rel="noopener" aria-label="Join WhatsApp community">
+    <span>💬</span>
+  </a>
+
+  <script src="app.js"></script>
 </body>
 </html>
